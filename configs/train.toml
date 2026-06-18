@@ -1,0 +1,30 @@
+[experiment]
+output_dir = "runs"
+
+[data]
+directory = "prepared_dataset"
+image_width = 384
+image_height = 216
+
+[model]
+architecture = "efficientnet_b0"
+pretrained = true
+
+[training]
+epochs = 30
+batch_size = 16
+classifier_learning_rate = 0.0003
+backbone_learning_rate = 0.00003
+weight_decay = 0.0001
+class_weighted_loss = true
+balanced_sampler = true
+
+[fine_tuning]
+freeze_backbone_initially = true
+unfreeze_last_blocks = 2
+unfreeze_at_epoch = 6
+
+[runtime]
+num_workers = 0
+seed = 42
+mixed_precision = true

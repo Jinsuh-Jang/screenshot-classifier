@@ -1,0 +1,101 @@
+[settings]
+allowed_labels = [
+  "coding_docs",
+  "media",
+  "game",
+  "web_browsing",
+  "communication",
+  "system_file",
+  "idle_unknown",
+]
+browser_processes = [
+  "chrome.exe",
+  "msedge.exe",
+  "brave.exe",
+  "vivaldi.exe",
+  "opera.exe",
+  "firefox.exe",
+  "whale.exe",
+]
+browser_fallback = "web_browsing"
+unknown_fallback = "idle_unknown"
+
+[process_exact]
+coding_docs = [
+  "code.exe", "cursor.exe", "devenv.exe", "eclipse.exe", "androidstudio64.exe",
+  "pycharm64.exe", "idea64.exe", "webstorm64.exe", "clion64.exe", "rider64.exe",
+  "notepad.exe", "notepad++.exe", "obsidian.exe", "notion.exe",
+  "winword.exe", "excel.exe", "powerpnt.exe", "outlook.exe", "thunderbird.exe",
+  "hwp.exe", "hword.exe", "hoffice.exe", "soffice.exe", "acrord32.exe", "acrobat.exe",
+  "sumatrapdf.exe", "cmd.exe", "powershell.exe", "pwsh.exe", "windowsterminal.exe",
+]
+media = [
+  "spotify.exe", "vlc.exe", "vlc64.exe", "potplayermini.exe", "potplayermini64.exe",
+  "wmplayer.exe", "gom.exe", "gom64.exe", "kmplayer.exe", "melonplayer.exe",
+]
+game = [
+  "league of legends.exe", "leagueclient.exe", "leagueclientux.exe", "riotclientservices.exe",
+  "valorant.exe", "valorant-win64-shipping.exe", "steam.exe", "steamwebhelper.exe",
+  "epicgameslauncher.exe", "battle.net.exe", "overwatch.exe", "minecraft.exe",
+  "minecraftlauncher.exe", "nexonplug.exe", "nexonlauncher.exe", "maplestory.exe",
+  "lostark.exe", "pubg.exe", "tslgame.exe", "fc_online.exe", "eaapp.exe", "xboxpcapp.exe",
+]
+communication = [
+  "kakaotalk.exe", "line.exe", "discord.exe", "slack.exe", "teams.exe", "ms-teams.exe",
+  "zoom.exe", "telegram.exe", "webex.exe", "skype.exe",
+]
+system_file = [
+  "explorer.exe", "taskmgr.exe", "control.exe", "systemsettings.exe",
+  "shellexperiencehost.exe", "searchhost.exe", "searchapp.exe", "applicationframehost.exe",
+  "installer.exe", "setup.exe", "update.exe", "updater.exe",
+]
+
+[process_contains]
+game = [
+  "steam", "riotclient", "leagueclient", "valorant", "battle.net", "overwatch",
+  "nexon", "maplestory", "lostark", "tslgame", "pubg", "minecraft",
+]
+media = ["potplayer", "gomplayer", "kmplayer", "melonplayer"]
+communication = ["kakaotalk", "discord", "telegram", "webex"]
+
+[path_contains]
+game = [
+  "/steamapps/common/", "/riot games/", "/nexon/", "/battle.net/",
+  "/epic games/", "/minecraft/", "/lostark/", "/pubg/",
+]
+coding_docs = [
+  "/microsoft vs code/", "/jetbrains/", "/hancom/", "/libreoffice/",
+]
+
+[domain_suffix]
+coding_docs = [
+  "github.com", "gitlab.com", "bitbucket.org", "stackoverflow.com", "stackexchange.com",
+  "docs.python.org", "pypi.org", "pytorch.org", "tensorflow.org", "scikit-learn.org",
+  "developer.mozilla.org", "learn.microsoft.com", "react.dev", "vuejs.org", "angular.dev",
+  "kotlinlang.org", "docs.oracle.com", "huggingface.co", "kaggle.com", "colab.research.google.com",
+  "notion.so", "notion.site", "docs.google.com", "drive.google.com", "office.com", "microsoft365.com",
+  "chatgpt.com", "claude.ai", "gemini.google.com", "perplexity.ai",
+  "mail.google.com", "gmail.com", "mail.naver.com", "mail.daum.net", "mail.worksmobile.com",
+  "outlook.live.com", "outlook.office.com", "mylms.korea.ac.kr", "lms.korea.ac.kr",
+  "localhost", "127.0.0.1",
+]
+media = [
+  "youtube.com", "youtu.be", "netflix.com", "tving.com", "wavve.com", "watcha.com",
+  "coupangplay.com", "laftel.net", "sooplive.co.kr", "afreecatv.com", "chzzk.naver.com",
+  "twitch.tv", "naver.tv", "spotify.com", "melon.com", "genie.co.kr", "bugs.co.kr",
+  "music-flo.com", "soundcloud.com", "vimeo.com", "nicovideo.jp",
+]
+communication = [
+  "discord.com", "slack.com", "teams.microsoft.com", "meet.google.com", "zoom.us",
+  "webex.com", "telegram.org", "messenger.com",
+]
+web_browsing = [
+  "naver.com", "daum.net", "google.com", "bing.com",
+  "fmkorea.com", "dcinside.com", "gall.dcinside.com", "inven.co.kr", "ruliweb.com",
+  "arca.live", "theqoo.net", "clien.net", "ppomppu.co.kr", "todayhumor.co.kr",
+  "op.gg", "fow.kr", "lol.ps", "dak.gg", "your.gg", "tracker.gg",
+  "coupang.com", "gmarket.co.kr", "auction.co.kr", "11st.co.kr", "ssg.com",
+  "smartstore.naver.com", "shopping.naver.com", "kurly.com", "musinsa.com",
+  "map.naver.com", "map.kakao.com", "finance.naver.com", "upbit.com", "bithumb.com",
+  "news.naver.com", "news.daum.net", "yna.co.kr", "chosun.com", "joongang.co.kr",
+]

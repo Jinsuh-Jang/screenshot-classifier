@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+
+data/
+data_*/
+data[0-9]*/
+prepared_dataset/
+app_logs/
+@AutomationLog.txt
+
+runs/
